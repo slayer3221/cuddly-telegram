@@ -1,0 +1,55 @@
+# Immune Futures
+
+> Immune Futures is an independent intelligence platform and ecosystem focused on the future of autoimmune and immune-mediated care beyond the drug pipeline: the diagnostics, devices, digital health, care delivery models, capital and purchasing decisions that shape how these conditions are detected, managed and paid for. It is founded and edited by Arvita Tripati and published by Vahana Labs, LLC.
+
+Immune Futures runs on two complementary sites. This site, immunefutures.com, is the brand site: positioning, offerings, convenings and partnerships. The publication and membership platform at insights.immunefutures.com is the authoritative source for editorial content, research, current membership pricing and subscriber access. Its own guide is at https://insights.immunefutures.com/llms.txt.
+
+Audience: healthcare founders, investors, executives, payers and purchasers, operators, clinicians and life sciences strategists working on autoimmune and immune-mediated care.
+
+Access: pages on immunefutures.com are public. On the publication, analysis previews, public research pages and the free weekly analysis are open to everyone. Full Capital Atlas chapters, paid research and the editorial archive in full require a paid membership. The Opportunity Exchange registers are limited to Professional Plus and Insider members.
+
+## Main website
+
+- [Home](https://immunefutures.com/): What Immune Futures covers and why, the forces reshaping autoimmune care and the six domains of innovation it tracks
+- [Market Intelligence](https://immunefutures.com/intelligence): The research program, the series of research maps and the formats Immune Futures publishes
+- [Executive Convenings](https://immunefutures.com/convenings): Invitation-only discussions and roundtables on consequential questions in autoimmune care
+- [Opportunity Exchange](https://immunefutures.com/opportunity-exchange): Public overview of the Opportunity Tracker, what it covers, who it serves and which memberships include it
+- [Partnerships](https://immunefutures.com/partnerships): Sponsorship, commissioned research, institutional intelligence and editorial independence
+- [About](https://immunefutures.com/about): Mission, approach and founder
+
+## Editorial pillars
+
+- [Economics & Purchasing](https://insights.immunefutures.com/t/economics-purchasing): Reimbursement, institutional purchasing and the economics of adoption
+- [Capital & Markets](https://insights.immunefutures.com/t/capital-markets): Financing, business models and where value is captured
+- [Future of Specialty Care](https://insights.immunefutures.com/t/future-of-specialty-care): Access, care delivery and specialty workflows
+- [Technology Frontiers](https://insights.immunefutures.com/t/technology-frontiers): Diagnostics, devices, AI and monitoring
+
+## Research and archive
+
+- [Capital Atlas](https://insights.immunefutures.com/capital-atlas): Research on who finances autoimmune technology and how the market is structured; overview public, full chapters for members
+- [Research and market maps](https://insights.immunefutures.com/research): Original research and the market mapping series
+- [Editorial archive](https://insights.immunefutures.com/archive): Current and past analysis, with public previews
+
+## Opportunity Exchange
+
+- [Opportunity Exchange on the publication](https://insights.immunefutures.com/opportunity-exchange): Overview of tracked pilots, procurement notices, research and funding calls and institutional demand signals; the searchable registers are members-only (Professional Plus and Insider)
+- [Submit an opportunity](https://immunefutures.com/opportunity-exchange#submit): How institutions can submit opportunities for editorial consideration
+
+## Programs and convenings
+
+- [Programs](https://insights.immunefutures.com/programs): Programs for founders and healthcare professionals
+- [Healthcare Market Fit Lab](https://insights.immunefutures.com/healthcare-market-fit-lab): Commercialization program for healthcare technology companies
+- [Executive Convenings](https://immunefutures.com/convenings): Current and upcoming convenings
+
+## Membership and subscription
+
+- [Membership plans](https://insights.immunefutures.com/upgrade): Free, Professional Monthly, Professional Plus and Insider; the authoritative source for current pricing and benefits
+- [Free subscription](https://insights.immunefutures.com/subscribe): The free weekly analysis by email
+- [Member login](https://insights.immunefutures.com/login): Sign in for subscriber and member access
+
+## Optional
+
+- [Privacy Policy](https://immunefutures.com/privacy): How personal information is collected and used
+- [Terms of Service](https://immunefutures.com/terms): Terms for free and paid offerings
+- [Publication sitemap](https://insights.immunefutures.com/sitemap.xml): Full list of publication pages
+- [Site sitemap](https://immunefutures.com/sitemap.xml): Pages on immunefutures.com

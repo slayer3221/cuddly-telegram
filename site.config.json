@@ -1,0 +1,15 @@
+{
+  "siteUrl": "https://immunefutures.com",
+  "beehiivUrl": "https://insights.immunefutures.com",
+  "beehiivUpgradePath": "/upgrade",
+  "capitalAtlasUrl": "https://insights.immunefutures.com/capital-atlas",
+  "editorialContact": "mailto:arvita@immunefutures.com",
+  "googleTagManagerId": "GTM-5FPG527C",
+  "opportunityExchange": {
+    "tracked": "117",
+    "categories": "10",
+    "checked": "December 22, 2026"
+  },
+  "beehiivLoginPath": "/login",
+  "opportunityTrackerUrl": "https://insights.immunefutures.com/opportunity-exchange"
+}

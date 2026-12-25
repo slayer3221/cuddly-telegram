@@ -1,0 +1,150 @@
+{
+  "status": "December 2026 edition: approved files supplied 9 Dec 2026. PDFs go in library-files/capital-atlas/2026-12/ (file names from each \"key\").",
+  "signIn": "/capital-atlas",
+  "publications": [
+    {
+      "id": "capital-atlas",
+      "title": "The Capital Atlas",
+      "landing": "/capital-atlas",
+      "summary": "Who finances autoimmune technology, and what the financing made possible.",
+      "editions": [
+        {
+          "id": "2026-12",
+          "label": "December 2026",
+          "current": true,
+          "landing": {
+            "eyebrow": "Immune Futures research · December 2026",
+            "headline": "Who finances autoimmune technology?",
+            "lede": "The Immune Futures Capital Atlas traces financing and support across 63 companies, including 44 building specifically for autoimmune or immune-mediated disease. Eight installments examine who funded the work, what the financing made possible, and what the public record establishes about commercial demand.",
+            "invite": "Subscribe free to Immune Futures to read the complete December edition, including the company index, financing histories and source-linked companion plates.",
+            "help": "Your welcome email from Immune Futures includes the reading link.",
+            "listHeading": "Eight installments",
+            "sampleHeading": "Why did a $140M financing announcement include a $115M Series D?",
+            "metaDescription": "Who finances autoimmune technology? The Immune Futures Capital Atlas traces financing and support across 63 companies in eight installments."
+          },
+          "sample": {
+            "image": "/assets/atlas/i05-sample.webp",
+            "installment": "I05",
+            "alt": "I05 slide from the Immune Futures Capital Atlas explaining why SetPoint's $140M financing announcement included a $115M Series D",
+            "caption": "From I05: why a $140M financing announcement included a $115M Series D."
+          },
+          "complete": {
+            "label": "Download the complete edition",
+            "key": "december-2026/immune-futures-capital-atlas-dec2026-all-complete-edition.pdf",
+            "fileName": "immune-futures-capital-atlas-dec2026-complete-edition.pdf"
+          },
+          "items": [
+            {
+              "id": "I01",
+              "title": "The capital ecosystem",
+              "question": "Who is connected to whom, through which events and roles?",
+              "files": [
+                {
+                  "kind": "installment",
+                  "label": "Installment PDF",
+                  "key": "december-2026/immune-futures-capital-atlas-dec2026-i01-carousel.pdf",
+                  "fileName": "immune-futures-capital-atlas-dec2026-i01-carousel.pdf"
+                }
+              ]
+            },
+            {
+              "id": "I02",
+              "title": "Financing the next study",
+              "question": "Who can finance the next evidence milestone, and who can hold the award?",
+              "files": [
+                {
+                  "kind": "installment",
+                  "label": "Installment PDF",
+                  "key": "december-2026/immune-futures-capital-atlas-dec2026-i02-carousel.pdf",
+                  "fileName": "immune-futures-capital-atlas-dec2026-i02-carousel.pdf"
+                }
+              ]
+            },
+            {
+              "id": "I03",
+              "title": "Formation and early-stage capital",
+              "question": "What did an early backer help a company secure?",
+              "files": [
+                {
+                  "kind": "installment",
+                  "label": "Installment PDF",
+                  "key": "december-2026/immune-futures-capital-atlas-dec2026-i03-carousel.pdf",
+                  "fileName": "immune-futures-capital-atlas-dec2026-i03-carousel.pdf"
+                }
+              ]
+            },
+            {
+              "id": "I04",
+              "title": "Repeat backing",
+              "question": "Which kinds of repeat backing does the record show?",
+              "files": [
+                {
+                  "kind": "installment",
+                  "label": "Installment PDF",
+                  "key": "december-2026/immune-futures-capital-atlas-dec2026-i04-carousel.pdf",
+                  "fileName": "immune-futures-capital-atlas-dec2026-i04-carousel.pdf"
+                }
+              ]
+            },
+            {
+              "id": "I05",
+              "title": "Beyond venture equity",
+              "question": "How much financing was actually available, and on what terms?",
+              "files": [
+                {
+                  "kind": "installment",
+                  "label": "Installment PDF",
+                  "key": "december-2026/immune-futures-capital-atlas-dec2026-i05-carousel.pdf",
+                  "fileName": "immune-futures-capital-atlas-dec2026-i05-carousel.pdf"
+                }
+              ]
+            },
+            {
+              "id": "I06",
+              "title": "Strategic capital",
+              "question": "Which part of a strategic organization made which commitment?",
+              "files": [
+                {
+                  "kind": "installment",
+                  "label": "Installment PDF",
+                  "key": "december-2026/immune-futures-capital-atlas-dec2026-i06-carousel.pdf",
+                  "fileName": "immune-futures-capital-atlas-dec2026-i06-carousel.pdf"
+                }
+              ]
+            },
+            {
+              "id": "I07",
+              "title": "From capital to customers",
+              "question": "What do commercial records establish?",
+              "files": [
+                {
+                  "kind": "installment",
+                  "label": "Installment PDF",
+                  "key": "december-2026/immune-futures-capital-atlas-dec2026-i07-carousel.pdf",
+                  "fileName": "immune-futures-capital-atlas-dec2026-i07-carousel.pdf"
+                }
+              ]
+            },
+            {
+              "id": "I08",
+              "title": "The missing infrastructure",
+              "question": "What did a search miss, and who can authorize or sustain the next piece of work?",
+              "files": [
+                {
+                  "kind": "installment",
+                  "label": "Installment PDF",
+                  "key": "december-2026/immune-futures-capital-atlas-dec2026-i08-carousel.pdf",
+                  "fileName": "immune-futures-capital-atlas-dec2026-i08-carousel.pdf"
+                }
+              ]
+            }
+          ],
+          "reader": {
+            "dir": "library-content/capital-atlas/2026-12/read",
+            "label": "Read online"
+          }
+        }
+      ]
+    }
+  ]
+}

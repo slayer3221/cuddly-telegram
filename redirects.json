@@ -1,0 +1,20 @@
+{
+  "_note": "Short links and old addresses. The build turns each into a small page that forwards visitors, because GitHub Pages has no server redirects. {beehiiv} and {atlas} come from site.config.json.",
+  "exact": {
+    "/executive-exchange": "/opportunity-exchange",
+    "/community": "/opportunity-exchange",
+    "/membership": "/opportunity-exchange",
+    "/join": "/opportunity-exchange",
+    "/capital-atlas": "{atlas}",
+    "/library": "{atlas}",
+    "/subscribe": "{beehiiv}/subscribe",
+    "/upgrade": "{beehiiv}/upgrade",
+    "/login": "{beehiiv}/login",
+    "/archive": "{beehiiv}/archive"
+  },
+  "prefix": {
+    "/capital-atlas/": "{atlas}",
+    "/library/": "{atlas}",
+    "/research/": "{atlas}"
+  }
+}
