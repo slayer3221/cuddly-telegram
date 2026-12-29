@@ -6,7 +6,7 @@ Immune Futures runs on two complementary sites. This site, immunefutures.com, is
 
 Audience: healthcare founders, investors, executives, payers and purchasers, operators, clinicians and life sciences strategists working on autoimmune and immune-mediated care.
 
-Access: pages on immunefutures.com are public. On the publication, analysis previews, public research pages and the free weekly analysis are open to everyone. Full Capital Atlas chapters, paid research and the editorial archive in full require a paid membership. The Opportunity Exchange registers are limited to Professional Plus and Insider members.
+Access: pages on immunefutures.com are public. On the publication, analysis previews, public research pages and the free weekly analysis are open to everyone. Full Capital Atlas chapters are free for subscribers through January 31, 2027. From February 1, 2027 they require a paid membership, as paid research and the full editorial archive already do. The Opportunity Exchange registers are limited to Professional Plus and Insider members.
 
 ## Main website
 
@@ -26,7 +26,7 @@ Access: pages on immunefutures.com are public. On the publication, analysis prev
 
 ## Research and archive
 
-- [Capital Atlas](https://insights.immunefutures.com/capital-atlas): Research on who finances autoimmune technology and how the market is structured; overview public, full chapters for members
+- [Capital Atlas](https://insights.immunefutures.com/capital-atlas): Research on who finances autoimmune technology and how the market is structured; overview public, full chapters free for subscribers through January 31, 2027, then for paid members
 - [Research and market maps](https://insights.immunefutures.com/research): Original research and the market mapping series
 - [Editorial archive](https://insights.immunefutures.com/archive): Current and past analysis, with public previews
 
@@ -37,8 +37,8 @@ Access: pages on immunefutures.com are public. On the publication, analysis prev
 
 ## Programs and convenings
 
-- [Programs](https://insights.immunefutures.com/programs): Programs for founders and healthcare professionals
-- [Healthcare Market Fit Lab](https://insights.immunefutures.com/healthcare-market-fit-lab): Commercialization program for healthcare technology companies
+- [Programs](https://immunefutures.com/programs): Applied executive education, including the Healthcare Market Fit Lab, a 12-week commercialization program for autoimmune innovation teams (founding cohort February 2027)
+- [Healthcare Market Fit Lab application](https://insights.immunefutures.com/forms/36766f03-0a26-4b51-9147-2bc5992b1637): Application form for the founding cohort
 - [Executive Convenings](https://immunefutures.com/convenings): Current and upcoming convenings
 
 ## Membership and subscription

@@ -16,6 +16,7 @@ The site is fully static: no database, no sign-in, no form backend.
 | llms.txt | /llms.txt: plain-text guide for language models; complements insights.immunefutures.com/llms.txt |
 | privacy.html | /privacy: Privacy Policy |
 | terms.html | /terms: Terms of Service |
+| programs.html | /programs: the Healthcare Market Fit Lab; Apply buttons go to the beehiiv application form |
 | partnerships.html | /partnerships, including sponsorship and underwriting at #sponsorship |
 
 Short links and old addresses are listed in `redirects.json`. GitHub Pages can't redirect on the server, so the build turns each one into a small page that forwards visitors at once (/subscribe, /upgrade, /login, /archive, /capital-atlas, /executive-exchange and the rest). Old /library, /research and /capital-atlas/... links are caught by the not-found page (`404.html`, built automatically) and sent to the Capital Atlas.
@@ -25,6 +26,7 @@ Short links and old addresses are listed in `redirects.json`. GitHub Pages can't
 | Button | Destination |
 |---|---|
 | Intelligence (nav, footer) | /intelligence |
+| Log in (nav) | beehiiv sign-in page (`beehiivLoginPath`) |
 | Subscribe (header) and subscribe forms | beehiiv subscribe page (`beehiivUrl` + /subscribe), tagged with `utm_campaign` for where on the site it came from |
 | Capital Atlas links | The Capital Atlas landing page on beehiiv (`capitalAtlasUrl`, insights.immunefutures.com/capital-atlas) |
 | Member login (footer) | beehiiv login (`beehiivUrl` + `beehiivLoginPath`) |

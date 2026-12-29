@@ -34,14 +34,15 @@ SITE_URL = (CONFIG.get('siteUrl') or 'https://immunefutures.com').rstrip('/')
 OX = CONFIG.get('opportunityExchange') or {}
 LOGIN = BEEHIIV + '/' + (CONFIG.get('beehiivLoginPath') or '/login').strip('/')
 TRACKER = CONFIG.get('opportunityTrackerUrl') or BEEHIIV + '/opportunity-exchange'
+PROGRAMS = '/programs'
 SUBSCRIBE = BEEHIIV + '/subscribe?utm_source=immunefutures.com&utm_medium=website&utm_campaign=header'
 ROUTES = {'index.html': '/', 'about.html': '/about', 'intelligence.html': '/intelligence', 'convenings.html': '/convenings',
-          'opportunity-exchange.html': '/opportunity-exchange', 'partnerships.html': '/partnerships',
+          'opportunity-exchange.html': '/opportunity-exchange', 'programs.html': '/programs', 'partnerships.html': '/partnerships',
           'privacy.html': '/privacy', 'terms.html': '/terms'}
-NAV = [('Market Intelligence', '/intelligence'), ('Executive Convenings', '/convenings'), ('Opportunity Exchange', '/opportunity-exchange'),
-       ('Partnerships', '/partnerships'), ('About', '/about')]
+NAV = [('Market Intelligence', '/intelligence'), ('Opportunity Exchange', '/opportunity-exchange'), ('Executive Convenings', '/convenings'),
+       ('Programs', PROGRAMS), ('Partnerships', '/partnerships'), ('About', '/about')]
 ACTIVE = {'about.html': 'About', 'intelligence.html': 'Market Intelligence', 'convenings.html': 'Executive Convenings', 'opportunity-exchange.html': 'Opportunity Exchange',
-          'partnerships.html': 'Partnerships'}
+          'programs.html': 'Programs', 'partnerships.html': 'Partnerships'}
 
 def esc(s):
     return html.escape(s or '', quote=True)
@@ -52,10 +53,13 @@ def nav_html(active):
         deco = ('border-bottom: 2px solid %s' % RAS) if name == active else 'border-bottom: 2px solid transparent'
         cur = ' aria-current="page"' if name == active else ''
         a += ('<a href="%s"%s style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 500; '
-              'text-decoration: none; color: %s; %s">%s</a>') % (href, cur, AUB, deco, name)
+              'text-decoration: none; color: %s; %s">%s</a>') % (esc(href), cur, AUB, deco, name)
+    # Log in opens beehiiv's sign-in page; this site has no accounts of its own
+    a += ('<a href="%s" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 600; '
+          'text-decoration: none; color: %s; border-bottom: 2px solid transparent">Log in</a>') % (esc(LOGIN), RAS_D)
     a += ('<a href="%s" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; '
           'font-size: 15px; font-weight: 600; text-decoration: none; background: %s; color: %s">Subscribe</a>') % (esc(SUBSCRIBE), AUB, POR)
-    return '<nav aria-label="Primary" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px">%s</nav>' % a
+    return '<nav aria-label="Primary" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px">%s</nav>' % a
 
 def absolutize(s):
     for f, r in ROUTES.items():
@@ -79,11 +83,11 @@ def fix_chrome(s, active):
     m = re.search(r'(<a href="[^"]*utm_campaign=footer" target="_blank" rel="noopener" style="([^"]*)">Subscribe</a>)', s)
     if m and '>Member login<' not in s:
         s = s.replace(m.group(1), m.group(1) + '<a href="%s" target="_blank" rel="noopener" style="%s">Member login</a>' % (esc(LOGIN), m.group(2)), 1)
-    # footer Explore column: add Capital Atlas
+    # footer Explore column: add Capital Atlas and Programs
     m = re.search(r'(<a href="/opportunity-exchange" style="font-size: 15px;[^"]*">Opportunity Exchange</a>)', s)
     if m:
         st = re.search(r'style="([^"]*)"', m.group(1)).group(1)
-        s = s.replace(m.group(1), '<a href="%s" style="%s">Capital Atlas</a>' % (esc(ATLAS), st) + m.group(1), 1)
+        s = s.replace(m.group(1), '<a href="%s" style="%s">Capital Atlas</a>' % (esc(ATLAS), st) + m.group(1) + '<a href="%s" style="%s">Programs</a>' % (esc(PROGRAMS), st), 1)
     return s
 
 def set_head(s, title, description, noindex=False, extra=''):
