@@ -39,7 +39,7 @@ ROUTES = {'index.html': '/', 'about.html': '/about', 'intelligence.html': '/inte
           'opportunity-exchange.html': '/opportunity-exchange', 'partnerships.html': '/partnerships',
           'privacy.html': '/privacy', 'terms.html': '/terms'}
 NAV = [('Market Intelligence', '/intelligence'), ('Executive Convenings', '/convenings'), ('Opportunity Exchange', '/opportunity-exchange'),
-       ('Partnerships', '/partnerships'), ('About', '/about')]
+       ('Programs', BEEHIIV + '/programs'), ('Partnerships', '/partnerships'), ('About', '/about')]
 ACTIVE = {'about.html': 'About', 'intelligence.html': 'Market Intelligence', 'convenings.html': 'Executive Convenings', 'opportunity-exchange.html': 'Opportunity Exchange',
           'partnerships.html': 'Partnerships'}
 
